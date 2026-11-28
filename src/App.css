@@ -1,0 +1,873 @@
+
+/* =========================================
+   RESCUECONNECT - PROFESSIONAL UI
+========================================= */
+
+:root {
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  color: #172b4d;
+  background: #f4f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: #f4f7fb;
+  color: #172b4d;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* =========================================
+   LOGIN PAGE
+========================================= */
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  background:
+    radial-gradient(circle at top right, #245477 0%, transparent 38%),
+    linear-gradient(135deg, #0b1930, #123b59);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 42px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.25);
+  text-align: center;
+}
+
+.login-logo {
+  font-size: 52px;
+  margin-bottom: 15px;
+}
+
+.login-card h1 {
+  color: #102747;
+  font-size: 30px;
+  font-weight: 750;
+  margin-bottom: 10px;
+}
+
+.login-card h2 {
+  color: #172b4d;
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.login-card > p {
+  color: #718096;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.login-subtitle {
+  line-height: 1.7;
+}
+
+.login-card form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.login-card label {
+  color: #334155;
+  font-size: 14px;
+  font-weight: 650;
+  margin: 14px 0 8px;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #dbe2ea;
+  border-radius: 9px;
+  background: #f8fafc;
+  outline: none;
+}
+
+.login-card input:focus {
+  border-color: #1683a5;
+  box-shadow: 0 0 0 3px rgba(22, 131, 165, 0.12);
+}
+
+.login-card button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 25px;
+  border: none;
+  border-radius: 9px;
+  background: #e5484d;
+  color: white;
+  font-weight: 700;
+}
+
+.login-card button:hover {
+  background: #c9343b;
+  transform: translateY(-2px);
+}
+
+.login-footer {
+  border-top: 1px solid #e8edf3;
+  margin-top: 28px;
+  padding-top: 18px;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.error,
+.management-error {
+  color: #dc2626 !important;
+  background: #fff1f2;
+  padding: 12px;
+  border-radius: 8px;
+  margin-top: 15px;
+}
+
+/* =========================================
+   MAIN DASHBOARD
+========================================= */
+
+.dashboard {
+  min-height: 100vh;
+  width: 100%;
+  background: #f4f7fb;
+}
+
+.dashboard-header {
+  min-height: 88px;
+  padding: 18px 6%;
+  background: #101e35;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  box-shadow: 0 3px 15px rgba(15, 30, 53, 0.12);
+}
+
+.dashboard-header h2 {
+  font-size: 25px;
+  font-weight: 750;
+  letter-spacing: -0.5px;
+}
+
+.header-user {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.header-user span {
+  font-size: 14px;
+  color: #e2e8f0;
+}
+
+.dashboard-header button {
+  background: #e5484d;
+  color: white;
+  border: none;
+  padding: 11px 23px;
+  border-radius: 8px;
+  font-weight: 650;
+}
+
+.dashboard-header button:hover {
+  background: #c9343b;
+  transform: translateY(-1px);
+}
+
+/* =========================================
+   DASHBOARD CONTENT
+========================================= */
+
+.dashboard-content {
+  width: min(1200px, 92%);
+  margin: 0 auto;
+  padding: 55px 0 70px;
+  text-align: center;
+}
+
+.dashboard-content h1 {
+  color: #102747;
+  font-size: clamp(28px, 4vw, 38px);
+  font-weight: 750;
+  margin-bottom: 14px;
+  letter-spacing: -1px;
+}
+
+.dashboard-content p {
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 10px;
+}
+
+/* =========================================
+   ADMIN DASHBOARD CARDS
+========================================= */
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 42px;
+  align-items: stretch;
+}
+
+.dashboard-card {
+  width: 100%;
+  min-height: 205px;
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid #e5eaf1;
+  border-top: 4px solid #e5484d;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(15, 30, 53, 0.05);
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  color: #172b4d;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-6px);
+  border-color: #cbd5e1;
+  box-shadow: 0 15px 30px rgba(15, 30, 53, 0.11);
+}
+
+.dashboard-card h3 {
+  color: #172b4d;
+  font-size: 19px;
+  font-weight: 750;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.dashboard-card p {
+  color: #718096;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.dashboard-card span {
+  display: block;
+  margin-top: 10px;
+  color: #d83b45;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* Dashboard icons */
+.dashboard-card svg {
+  width: 30px;
+  height: 30px;
+  color: #e5484d;
+  margin-bottom: 12px;
+}
+
+/* =========================================
+   BACK BUTTON
+========================================= */
+
+.back-button {
+  display: block;
+  margin: 0 auto 28px;
+  padding: 11px 19px;
+  background: #172b4d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.back-button:hover {
+  background: #28466d;
+  transform: translateY(-2px);
+}
+
+/* =========================================
+   MANAGEMENT PAGES
+========================================= */
+
+.management-page,
+.incidents-page {
+  width: min(1250px, 94%);
+  margin: 25px auto;
+  padding: 20px 10px;
+  text-align: left;
+}
+
+.management-page h1,
+.incidents-heading h1 {
+  color: #102747;
+  font-size: 30px;
+  font-weight: 750;
+  margin-bottom: 10px;
+}
+
+.management-page > p,
+.incidents-heading p {
+  color: #718096;
+  font-size: 15px;
+  margin-bottom: 25px;
+}
+
+.management-form,
+.management-table-card,
+.incident-table-card {
+  background: white;
+  padding: 26px;
+  margin: 24px 0;
+  border: 1px solid #e8edf3;
+  border-radius: 13px;
+  box-shadow: 0 5px 20px rgba(15, 30, 53, 0.04);
+}
+
+.management-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.management-form h2 {
+  grid-column: 1 / -1;
+  color: #172b4d;
+  font-size: 20px;
+}
+
+.management-form input,
+.management-form select,
+.management-form textarea,
+.management-table-card select,
+.incident-table-heading select {
+  width: 100%;
+  padding: 12px 14px;
+  background: #ffffff;
+  border: 1px solid #dbe2ea;
+  border-radius: 8px;
+  outline: none;
+}
+
+.management-form input:focus,
+.management-form select:focus,
+.management-form textarea:focus {
+  border-color: #1683a5;
+  box-shadow: 0 0 0 3px rgba(22, 131, 165, 0.1);
+}
+
+.management-form textarea {
+  min-height: 100px;
+  grid-column: 1 / -1;
+}
+
+.management-form button,
+.management-heading button,
+.client-actions button,
+.incidents-heading button {
+  width: fit-content;
+  background: #e5484d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 19px;
+  font-weight: 650;
+}
+
+.management-form button:hover,
+.management-heading button:hover,
+.client-actions button:hover,
+.incidents-heading button:hover {
+  background: #c9343b;
+}
+
+.management-heading,
+.incidents-heading,
+.incident-table-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.management-heading h2,
+.incident-table-heading h2 {
+  color: #172b4d;
+  font-size: 21px;
+}
+
+/* =========================================
+   TABLES
+========================================= */
+
+.management-table-wrapper,
+.incident-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.management-table,
+.incident-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.management-table th,
+.management-table td,
+.incident-table th,
+.incident-table td {
+  padding: 15px 13px;
+  border-bottom: 1px solid #e9edf3;
+  white-space: nowrap;
+  font-size: 14px;
+}
+
+.management-table th,
+.incident-table th {
+  background: #f3f6fa;
+  color: #334155;
+  font-weight: 750;
+}
+
+.management-table td,
+.incident-table td {
+  color: #53657b;
+}
+
+.management-table tbody tr:hover,
+.incident-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.management-table button,
+.incident-table td button {
+  padding: 8px 12px;
+  margin: 3px;
+  background: #e5484d;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.management-table button:hover,
+.incident-table td button:hover {
+  background: #c9343b;
+}
+
+.management-success {
+  color: #15803d !important;
+  background: #eaf8ef;
+  padding: 12px;
+  border-radius: 8px;
+  margin-top: 12px;
+}
+
+/* =========================================
+   INCIDENT SUMMARY
+========================================= */
+
+.incident-summary,
+.client-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin: 28px 0;
+}
+
+.incident-summary-card,
+.client-summary > div {
+  background: white;
+  padding: 24px;
+  border: 1px solid #e8edf3;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(15, 30, 53, 0.04);
+}
+
+.incident-summary-card span,
+.client-summary span {
+  color: #718096;
+  font-size: 14px;
+}
+
+.incident-summary-card h2,
+.client-summary strong {
+  display: block;
+  color: #102747;
+  font-size: 29px;
+  margin-top: 12px;
+}
+
+.client-summary svg {
+  color: #e5484d;
+  width: 28px;
+  height: 28px;
+}
+
+.client-summary strong {
+  font-weight: 750;
+}
+
+/* =========================================
+   CLIENT DASHBOARD
+========================================= */
+
+.client-actions {
+  margin: 22px 0;
+}
+
+.client-actions button {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 900px) {
+  .dashboard-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .incident-summary,
+  .client-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .dashboard-header {
+    padding: 17px 5%;
+  }
+
+  .dashboard-header h2 {
+    font-size: 21px;
+  }
+
+  .header-user {
+    width: 100%;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .dashboard-content {
+    width: 92%;
+    padding-top: 35px;
+  }
+
+  .dashboard-content h1 {
+    font-size: 27px;
+  }
+
+  .dashboard-cards,
+  .incident-summary,
+  .client-summary,
+  .management-form {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-card {
+    min-height: 175px;
+  }
+
+  .management-page,
+  .incidents-page {
+    padding: 12px 4px;
+  }
+
+  .management-form,
+  .management-table-card,
+  .incident-table-card {
+    padding: 18px;
+  }
+
+  .management-heading,
+  .incidents-heading,
+  .incident-table-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .login-card {
+    padding: 32px 24px;
+  }
+
+  .login-card h1 {
+    font-size: 26px;
+  }
+}
+
+/* =========================================
+   ADMIN DASHBOARD - MODULE CARD FIX
+========================================= */
+
+.admin-page {
+  width: min(1150px, 92%);
+  margin: 0 auto;
+  padding: 45px 0 60px;
+}
+
+.admin-welcome {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  padding: 25px 10px;
+  margin-bottom: 35px;
+  text-align: left;
+}
+
+.admin-welcome > svg {
+  color: #1e426b;
+  flex-shrink: 0;
+}
+
+.admin-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #24527c;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  margin-bottom: 22px;
+}
+
+.admin-welcome h1 {
+  color: #102747;
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.admin-welcome p {
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.admin-section-title {
+  text-align: left;
+  margin: 25px 0;
+}
+
+.admin-section-title h2 {
+  color: #102747;
+  font-size: 23px;
+  margin-bottom: 8px;
+}
+
+.admin-section-title p {
+  color: #718096;
+  font-size: 15px;
+}
+
+/* Three separate cards with proper spacing */
+
+.admin-feature-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px !important;
+  width: 100%;
+  align-items: stretch;
+}
+
+.admin-feature-card {
+  width: 100%;
+  min-width: 0;
+  min-height: 235px;
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 14px;
+
+  background: #ffffff !important;
+  color: #172b4d !important;
+  border: 1px solid #e2e8f0 !important;
+  border-top: 4px solid #e5484d !important;
+  border-radius: 14px;
+  text-align: left;
+
+  box-shadow: 0 5px 18px rgba(15, 30, 53, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.admin-feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 28px rgba(15, 30, 53, 0.12);
+  border-color: #cbd5e1 !important;
+}
+
+.admin-feature-icon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff0f0;
+  color: #e5484d;
+  border-radius: 12px;
+}
+
+.admin-feature-card h3 {
+  color: #172b4d !important;
+  font-size: 19px;
+  font-weight: 750;
+  line-height: 1.4;
+}
+
+.admin-feature-card p {
+  color: #718096 !important;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.admin-feature-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+  color: #d83b45 !important;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* Responsive layout */
+
+@media (max-width: 850px) {
+  .admin-feature-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 550px) {
+  .admin-feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-welcome {
+    padding: 20px 0;
+  }
+
+  .admin-welcome h1 {
+    font-size: 27px;
+  }
+
+  .admin-welcome > svg {
+    width: 35px;
+  }
+
+  .admin-page {
+    padding-top: 25px;
+  }
+}
+
+/* LOGIN AND REGISTRATION TABS */
+
+.auth-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding: 5px;
+  margin: 20px 0;
+  background: #f1f5f9;
+  border-radius: 9px;
+}
+
+.auth-tabs button {
+  margin: 0;
+  padding: 11px;
+  background: transparent;
+  color: #64748b;
+  border: none;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.auth-tabs button:hover {
+  background: #e2e8f0;
+  transform: none;
+}
+
+.auth-tabs button.active {
+  background: #102747;
+  color: white;
+}
+
+.login-card select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #dbe2ea;
+  border-radius: 9px;
+  background: #f8fafc;
+  outline: none;
+}
+
+.login-card select:focus {
+  border-color: #1683a5;
+}
+
+.auth-success {
+  color: #15803d;
+  background: #eaf8ef;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-top: 15px;
+  text-align: center;
+}
+/* Fix text visibility in form fields */
+input,
+textarea,
+select {
+  color: #1f2937 !important;
+  background-color: #ffffff !important;
+  caret-color: #1f2937;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #6b7280 !important;
+  opacity: 1;
+}
